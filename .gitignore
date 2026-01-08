@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+
+# Environment Variables (CRITICAL: Never push secrets)
+.env
+*/.env
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific temporary files
+review_report.md
+agent_analysis_report.md
+Dockerfile
+.dockerignore
+test_project/
+.github/workflows/
+
+# OS
+.DS_Store
+Thumbs.db
