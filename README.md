@@ -49,8 +49,8 @@ Diagnoses system failures and bottlenecks using logs and a built-in RAG-based kn
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/agentic-devops-suite.git
-   cd agentic-devops-suite
+   git clone https://github.com/87650/Progtools.git
+   cd Progtools
    ```
 
 2. **Create and activate a virtual environment:**
